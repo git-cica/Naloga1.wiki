@@ -1,1 +1,2 @@
-Sem študent programa ITK na FERI-ju.
+Sem ustanovitelj in lastnik podjetja Ridex.
+
